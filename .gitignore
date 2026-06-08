@@ -1,0 +1,21 @@
+# Environments
+venv/
+.env
+
+# Large Raw Datasets
+img_align_celeba/
+list_attr_celeba.csv
+*.zip
+*.tar.gz
+
+# Generated Image Subsets
+eyeglasses_no_images/
+eyeglasses_yes_images/
+wearing_hat_no_images/
+wearing_hat_yes_images/
+young_no_images/
+young_yes_images/
+
+# System Files
+.DS_Store
+Thumbs.db

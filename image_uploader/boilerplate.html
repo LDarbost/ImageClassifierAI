@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Triple AI Classifier</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/p5.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.4.0/addons/p5.dom.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+</head>
+
+<body>
+  <div class="app-card">
+    <header>
+      <h1>AI Image Classifier</h1>
+      <p>Analyse one image with three distinct AI models</p>
+    </header>
+
+    <div class="upload-section">
+      <input type="file" id="imageUpload" accept="image/*" />
+    </div>
+
+    <div id="image_container"></div>
+
+    <div class="results-grid">
+      <div class="result-box">
+        <h3>Model 1</h3>
+        <div id="res-0" class="res-list">Waiting...</div>
+      </div>
+      <div class="result-box">
+        <h3>Model 2</h3>
+        <div id="res-1" class="res-list">Waiting...</div>
+      </div>
+      <div class="result-box">
+        <h3>Model 3</h3>
+        <div id="res-2" class="res-list">Waiting...</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="services.js"></script>
+</body>
+</html>
